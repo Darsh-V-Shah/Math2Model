@@ -62,7 +62,7 @@ Math2Model is built around one principle:
 - [x] L1 Regularization
 - [x] L1 vs L2 Regularization
 - [x] Solved California Housing Dataset using Polynomial Regression and L2 Regularization
-- [ ] SVM
+- [x] SVM (without the kernel trick)
 - [ ] Neural Networks
 - [ ] KNN
 - [ ] K-Means
