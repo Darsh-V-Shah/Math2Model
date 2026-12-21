@@ -63,10 +63,10 @@ Math2Model is built around one principle:
 - [x] L1 vs L2 Regularization
 - [x] Solved California Housing Dataset using Polynomial Regression and L2 Regularization
 - [x] SVM (without the kernel trick)
+- [x] Decision Trees
 - [ ] Neural Networks
 - [ ] KNN
 - [ ] K-Means
-- [ ] Decision Trees
 - [ ] Random Forests
 - [ ] XGBoost
 
